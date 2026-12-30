@@ -234,3 +234,11 @@ Paseo is an independent project used by tens of thousands of developers daily, b
 ## License
 
 Apache-2.0
+
+## Interface guide
+
+Choose a workspace in the sidebar to return to its agents and terminals.
+
+<img src="assets/store-screenshots/output/apple/01-sidebar.png" width="320" alt="Workspaces">
+
+[Open the guide](docs/guide-interfaces.md)
